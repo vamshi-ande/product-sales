@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section class="product-main">
+    <div class="product-container">
+         <div class="product-header">
+            <h1>Products</h1>
+            <button class="add-product"> <i class="bi bi-plus-circle-fill"></i> Add Product</button>
+         </div>
+        <div class="products-list">
+
+        </div>
+        <div class="product-total">
+            <h4>Total Quantity : <span class="quantity"></span></h4>
+            <h2>Total Sales : Rs.<span class="sales"></span></h2>
+        </div>
+        <div class="add-product-main">
+            <h4>Add Product</h4>
+            <span class="close-form"><i class="bi bi-x-lg"></i></span>
+            <form class="add-product-form">
+                <input class="product-name" type="text" placeholder="Enter Product Name">
+                <input class="product-quantity" type="number" placeholder="Enter Quantity">
+                <input class="product-price" type="number" placeholder="Enter Product Price">
+                <input class="submit-btn" type="submit" value="Add Product">
+            </form>
+        </div>
+    </div>
+</section>
+    
+<script src="app.js"></script>
+</body>
+</html>
